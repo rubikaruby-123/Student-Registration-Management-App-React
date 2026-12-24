@@ -1,56 +1,22 @@
+# CampusFlow – Smart Student Registration & Management System
 
-# Student Registration & Management App
+React + Vite app with working CRUD (React state + localStorage), search/filter/sort/pagination,
+four switchable themes, glassmorphism UI and reduced-motion-aware animations.
 
-## Project Overview
-A responsive Student Registration and Management Application developed using React.js. This application enables users to efficiently manage student records through a simple and interactive user interface.
+## Run locally
+Requires Node.js 18 or newer.
 
-## Key Features
-- Register new student details.
-- View all registered student records.
-- Search students by name.
-- Edit existing student information.
-- Delete student records.
-- Form validation for accurate data entry.
-- Responsive and user-friendly interface.
+    npm install
+    npm run dev          # opens http://localhost:5173
 
-## Technologies Used
-- React.js
-- JavaScript (ES6+)
-- HTML5
-- CSS3
+## Production build
+    npm run build        # output in dist/
+    npm run preview      # serve the build locally
 
-## Installation and Setup
+Static hosts need a fallback to index.html so deep links such as /students work.
 
-**1. Clone the Repository**
-```bash
-git clone <repository-url>
-```
-
-**2. Navigate to the Project Directory**
-```bash
-cd student-registration-app
-```
-
-**3. Install Dependencies**
-```bash
-npm install
-```
-
-**4. Run the Application**
-```bash
-npm run dev
-```
-
-**5. Open in Browser**
-
-Visit the local development URL displayed in the terminal.
-
-## Project Objective
-To develop a user-friendly student management system while gaining practical knowledge of React components, props, state management, event handling, and form validation.
-
-## Author
-**Rubika Sakthi M**
-
----
-
-*Developed as part of React.js practical learning and project development.*
+## Structure
+- src/context – StudentContext (single data source for all CRUD) and ThemeContext
+- src/utils/storage.js – repository layer; swap its functions for fetch() calls to add a backend
+- src/utils/validation.js – form validation rules
+- src/components, src/pages – UI; src/styles – themes.css (CSS variables), global.css, animations.css
